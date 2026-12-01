@@ -7,7 +7,7 @@ import ToggleButton from "./components/ui/toggle-button";
 import { blogs, neoseiki } from "./data/content";
 
 export default function AccountFeatureDetail() {
-  const [activeTab, setActiveTab] = useState<"papers" | "blog">("blog");
+  const [activeTab, setActiveTab] = useState<"papers" | "blog">("papers");
 
   const filteredPosts = blogs.filter((blog) =>
     activeTab === "papers" ? !blog.isBlog : blog.isBlog
